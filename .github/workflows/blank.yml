@@ -5,8 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: print the task
-        run: echo "Hello World"
-      - name: print the task
         run: |
-          echo: "Hello World"
-          echo: "this is githubactions class"
+          echo "Hello World"
+          echo "this is github actions class"
